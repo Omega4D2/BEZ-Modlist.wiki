@@ -1,4 +1,3 @@
-# Starting Information
 ## Required PC Specifications
 Boston Exclusion Zone was built and is played on my streaming rig. I cannot give you an exact answer to any questions that are “Can my system run this?” Truthfully, I have no idea if you can. However, in general, it seems to play this mod list at 1440p/60FPS in most areas (excluding the City of Boston), you need similar or better specs than mine.
 * CPU: AMD Ryzen 7 7700X 4.5 GHZ 8-Core Processor
