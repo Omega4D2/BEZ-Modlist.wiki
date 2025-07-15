@@ -13,4 +13,14 @@ Fallout 4: Boston Exclusion Zone is the modding project I started working on in 
 To install this mod list properly requires you to read this document in its entirety. Simply put, if you aren’t able to put the time into reading this document, I can’t guarantee results, and this will more than likely result in you having a very broken Fallout 4, so please be patient and take your time. If you need assistance with installation or just have questions in general, feel free to @ping me in the [Discord](https://discord.gg/vault-omega-564175341774569492) or just DM me over on there (@Omega4D2). My mod list makes massive sweeping changes not just to the game but to many of the mods that are present in this list, so much so that if you just installed the mods in this list and did not have my edits/changes the experiences would be completely different, that being said, if you run into any issues with any mods or just the list in general, please report them in the Discord to me and not to the original mod pages/authors. A final disclaimer, Fallout 4, the game itself, just isn’t built right, and because of that, performance and stability cannot be guaranteed. Even if we have identical system specs, what works for me might not work for you.
 ## Wiki Navigation
 ### [Preparation Before Installation](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Preparation-Before-Installation)
+* [Required PC Specifications](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#required-pc-specifications)
+* [Storage Requirements](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#storage-requirements)
+* [Deleting Fallout 4](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#storage-requirements)
+* [Disabling the HD Texture Pack](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#disabling-the-hd-texture-pack)
+* [Fresh Fallout 4 Install](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#fresh-fallout-4-install)
+* [Start Fallout 4](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#start-fallout-4)
+* [Changing Steam Update Behaviors](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#changing-steam-update-behaviors)
+* [Downgrading Fallout 4](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#downgrading-fallout-4)
+* [Fallout 4 Script Extender](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#fallout-4-script-extender)
+* [ENB Series and REACTOR ENB](https://github.com/Omega4D2/BEZ-Modlist/wiki/01-‐-Starting-Information#fallout-4-script-extender)
 ### [Mod Organizer 2 Setup](https://github.com/Omega4D2/BEZ-Modlist/wiki/02-‐-Mod-Organizer-2-Setup)
