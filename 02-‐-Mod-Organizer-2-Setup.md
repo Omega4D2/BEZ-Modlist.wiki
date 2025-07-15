@@ -1,3 +1,4 @@
+![](https://i.imgur.com/2jxbKgE.png)
 ## Using Mod Organizer 2
 I cannot stress this enough: VORTEX IS SHIT. For the love of god, never use it. If you plan on playing Fallout for more than 1 week and want stability, MO2 is the only way to play the game. Vortex was designed for novice temp users who will play for a very short amount of time and then jump ship. MO2 allows for direct editing of load and priority order without that stupid rules system.
 
