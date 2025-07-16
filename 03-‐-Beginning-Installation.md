@@ -4,7 +4,8 @@ To install many of the mods found in this mod list, you will need to join a few 
 You will need to join my server, Vault John, NP3/No Piracy 3, MAIM Discord, The Black Pearl, War Controversy, KB-47 Discord, XHX/HXH, and Mojave FOB.
 
 ## Installing Mod From The Mod List
-Now the priority order list is below in this document. If you have access to the list, go section by section and download then sort each mod in its section until you reach the end.
+The full mod list and priority order can be found in the Discord for Patreon supporters. At this point, you can start installing the individual files in the order they are listed. Once you install a mod, please make sure to place it in the separator that it's supposed to go into.
+[Patreon](www.patreon.com/Omega4D2) KoFi
 
 ## Updating The Mod List and Mods
 Do not ever update any mods in the mod list if they are updated in the middle of the month. I know that seems odd, and most of the time, mod updates are fine to download and use, but on some occasions, they can royally fuck up something and break the game/BEZ modules. If you plan on supporting me long term and want to update the mod list in the future, please refrain from updating mods until I update them myself (so basically, the first of the month when the new updated mod list doc is sent out). In the Changelog section, I document what mods have been updated, and you can easily download them from there.
