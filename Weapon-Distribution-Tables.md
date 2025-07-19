@@ -11,7 +11,6 @@
 | AUG A1           |  5.56x45mm   | 0           |                              |                              |
 | AUG A3           |  5.56x45mm   | 0           |                              |                              |
 | SIG MCX SPEAR    |  6.8x51mm    | 35          |                              |                              |
-|                  |              |             |                              |                              |
 ## Marksman Rifles
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
@@ -19,49 +18,52 @@
 | SA M14           |              |             |                              |                              |
 | B&T SPR300       |              |             |                              |                              |
 | FN SCAR-H        |              |             |                              |                              |
-|                  |              |             |                              |                              |
 ## Heavy Weapons
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
 | KGolf            |              |             |                              |                              |
 | M203 GL          |              |             |                              |                              |
 | SI MK-18         |              |             |                              |                              |
-|                  |              |             |                              |                              |
 ## Melee Weapons
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
+| SP-8             |              |             |                              |                              |
+| Miller Bros      |              |             |                              |                              |
+| Tomahawk         |              |             |                              |                              |
+| Taiga Machete    |              |             |                              |                              |
+| Climbing Axe     |              |             |                              |                              |
+| Voodoo Axe       |              |             |                              |                              |
+| Mk48 Machete     |              |             |                              |                              |
 ## Pistols
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
+| Revolver         |              |             |                              |                              |
+| Sig P320         |              |             |                              |                              |
+| M45A1            |              |             |                              |                              |
+| Glock 17         |              |             |                              |                              |
+| Glock 18         |              |             |                              |                              |
+| Glock 19x        |              |             |                              |                              |
 ## Shotguns
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
+| M2 Agency        |              |             |                              |                              |
+| Mossberg 590     |              |             |                              |                              |
 ## Submachinegun
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
+| Hnk MP5          |              |             |                              |                              |
+| SIG MCX          |              |             |                              |                              |
+| Honey Badger     |              |             |                              |                              |
+| HnK MP7A1        |              |             |                              |                              |
+| HnK MP7A2        |              |             |                              |                              |
+| HnK UMP          |              |             |                              |                              |
 ## Snipers
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
-|                  |              |             |                              |                              |
+| Remington M700   |              |             |                              |                              |
+| CheyTac M200     |              |             |                              |                              |
+| SA M1A           |              |             |                              |                              |
+| Orsis T-5000     |              |             |                              |                              |
 ## Thrown Equipment
 | Weapon Name      |  Ammunition  | Spawn Level | Variants Spawn %             | Notes                        |
 |------------------|--------------|-------------|------------------------------|------------------------------|
