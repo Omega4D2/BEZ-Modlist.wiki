@@ -1,6 +1,7 @@
 ![](https://i.imgur.com/TRGK4hS.png)
 
 ## Tiered Boss Gear
+Boss NPCs will have various loadouts that range in quality, depending on the player's level. This will not guarantee that you will always get the highest available tier gear set (if you are level 50, you can still end up fighting a boss with Tier I > VI)
 * Level Ranges 
   * Tier I = LVL 0
   * Tier II = LVL 10
@@ -17,8 +18,7 @@
 * Metal/gas-based cooking stations require oil to cook
 
 ## The Lost Captain's Bunker
-* Function as Player starting position
-* Player home mod
+Starting position or unlockable player home. Various parts of the home can be upgraded to get better benefits.
 * Allow players to upgrade the bunker with junk items
 * Make workbenches and shit with junk
 * Upgrade workbenches to reduce the cost of stuff
@@ -30,16 +30,12 @@
 * Respawn mod
 
 ## Scarab Stashes
+Various locked loot containers that will randomly appear, mostly buried in the ground all over the map, containing randomized loot.
 * Random containers spawn on the ground
 * Requires a key to open
 * When opened, the key will be used
 * Contents will be randomized
 * Random chance for an already looted stash with a note in it
-
-## High Tier Pelican Cases
-* Case random spawn around the world
-* You pick up a case and have to use a key to open it in the inventory
-* Can share a key with the Jaeger stash mod
 
 ## Weapon Mod Rework
 * Increase bullet projectile velocity
