@@ -11,6 +11,7 @@ Boss NPCs will have various loadouts that range in quality, depending on the pla
   * Tier VI = LVL 50
 
 ## Cooking Overhaul
+Cooking costs will all be adjusted to require fuel to make, depending on the item crafted, the amount of fuel needed will vary in range.
 * Make Jerry cans 50/50 spawn
 * Make Jerry cans have like 50 fuel/oil
 * Increase the weight of cans to match the new value
@@ -18,7 +19,7 @@ Boss NPCs will have various loadouts that range in quality, depending on the pla
 * Metal/gas-based cooking stations require oil to cook
 
 ## The Lost Captain's Bunker
-Starting position or unlockable player home. Various parts of the home can be upgraded to get better benefits.
+Starting position or unlockable player home. Various parts of the house can be upgraded to get better benefits.
 * Allow players to upgrade the bunker with junk items
 * Make workbenches and shit with junk
 * Upgrade workbenches to reduce the cost of stuff
