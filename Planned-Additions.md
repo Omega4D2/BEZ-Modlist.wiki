@@ -19,14 +19,14 @@
 * Fill the car to start your raid in specific locations
 * Respawn mod
 
-### Jaeger Stashes
+### Scarab Stashes
 * Random containers spawn on the ground
 * Requires a key to open
 * When opened, the key will be used
 * Contents will be randomized
 * Random chance for an already looted stash with a note in it
 
-### Pelican Cases
+### High Tier Pelican Cases
 * Case random spawn around the world
 * You pick up a case and have to use a key to open it in the inventory
 * Can share a key with the Jaeger stash mod
