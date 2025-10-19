@@ -32,9 +32,20 @@ This section will go into detail about the various changes made by the BEZ - Cor
 * Cure addiction cost set to 150 was 75
 
 ## Consumables Changes
+* All food/ALCH items have had their healing effects removed
+* Bottled drinks with caps have had the cap add MGEF removed for immersion sake (Caps are now USD)
+* Basic alcoholic beverages (beers) have reduced addiction chance (15% > 3%)
+* Hard alcoholic drinks (not beers) have a slightly elevated addiction chance ( )
+* All bottled drinks will return a bottle after consumption
+* Some canned goods will return a tin/aluminum can after consumption
 
 ## Crafting & Caliber Changes
-* 
+* Previously known as Operator Edits - Gunpowder Crafting Redux
+* Doubled the amount of ammo that can spawn on NPCs and vendors.
+* Created general ammunition crafting/dissembling recipes for all ammo added by Caliber - Complex
+* Disassembling ammo will give you a new misc item “Gunpowder” which can be used along with steel to make different ammo
+* You can now craft Nuclear Material at the Chem Bench using Brain Fungus or Glowing Mushrooms If you have Chemist LVL 1
+
 
 ## Population Chganges
 * 
