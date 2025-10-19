@@ -1,5 +1,6 @@
 ![](https://i.imgur.com/BzDE34g.png)
-
+## Boston Exclusion Zone Packed Textures
+In this section, I will list all the texture and mesh replacer mods I use and provide detailed instructions on how to pack them into two BA2 files to minimize the number of mods loading individually in the load order. Once you are done combining the texture mods into 1 cumulative mod file, go back to [Manual Downloaded Files](https://github.com/Omega4D2/BEZ-Modlist/wiki/03-%E2%80%90-Beginning-Installation#manual-downloaded-files) and continue following the instructions listed.
 ## Base Textures
 ### High-End Texture Option
 High-end textures are for high-end cards and systems with ≥8GB of VRAM
@@ -15,9 +16,6 @@ Low-end textures are for lower-end cards and systems <8GB of VRAM
 * [Vivid Fallout - LOD and Far Distant Detail](https://www.nexusmods.com/fallout4/mods/71745)
 * [Vivid Fallout - LOD and Distant Detail - Far Harbor](https://www.nexusmods.com/fallout4/mods/71976)
 * [Vivid Fallout - LOD and Far Distant Detail - Nuka World](https://www.nexusmods.com/fallout4/mods/72024)
-
-## Boston Exclusion Zone Packed Textures
-In this section, I will list all the texture and mesh replacer mods I use and provide detailed instructions on how to pack them into two BA2 files to minimize the number of mods loading individually in the load order.
 
 ## Textures & Meshes - Boston Exclusion Zone Packed Textures
 All textures in this section have been packed into 2 BA2 files, a Main and Texture file, to save on ESP and BA2 Space. Unfortunately, this isn't available to you, as I do not have the right to repack and distribute these files to you. However, you can pack them all yourself using BSArchivePro if you prefer, or simply download and use them as is; either approach is acceptable. Additionally, when installing the mods, I list the option I chose on the mod page and in the FOMOD installer, if one is present.
