@@ -7,7 +7,7 @@ You will need to join my server, Vault John, NP3/No Piracy 3, MAIM Discord, The 
 The full mod list and priority order can be found in the Discord for Patreon supporters. At this point, you can start installing the individual files in the order they are listed. Once you install a mod, please make sure to place it in the separator that it's supposed to go into.
 [Patreon](www.patreon.com/Omega4D2) KoFi
 
-## [Creating The B.E.Z. Packed Textures](https://github.com/Omega4D2/BEZ-Modlist/wiki/B.E.Z.-Packed-Textures)
+### [Creating The B.E.Z. Packed Textures](https://github.com/Omega4D2/BEZ-Modlist/wiki/B.E.Z.-Packed-Textures)
 This part of the mod list is optional but definitely recommended as it further enhances the game while also reducing BA2 and ESP bloat. Please jump to the linked section above to start making the custom texture pack that the modpack uses, then navigate back here once you are done.
 
 ### Manual Downloaded Files
